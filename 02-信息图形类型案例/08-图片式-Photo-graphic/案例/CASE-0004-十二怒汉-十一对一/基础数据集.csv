@@ -1,0 +1,3 @@
+group_id,group_name,visible_hand_count,visual_color,gesture
+G01,dark_pointing,11,dark,point_to_center
+G02,white_holding,1,white,hold_clock_hand
