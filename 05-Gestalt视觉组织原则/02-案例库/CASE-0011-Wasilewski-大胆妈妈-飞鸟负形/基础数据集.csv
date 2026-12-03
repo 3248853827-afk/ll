@@ -1,0 +1,6 @@
+region_id,region_name,visible_elements,visual_relation,evidence_level
+R01,background,solid_black_field,negative_space,observed
+R02,upper_left,large_white_tapered_wing,white_bird_silhouette,observed
+R03,central_left,curved_black_white_interlock,figure_ground_boundary,observed
+R04,mid_lower,white_bird_body_head_and_eye,bird_identification,observed
+R05,right_margin,vertical_polish_author_and_title,work_identification,observed
