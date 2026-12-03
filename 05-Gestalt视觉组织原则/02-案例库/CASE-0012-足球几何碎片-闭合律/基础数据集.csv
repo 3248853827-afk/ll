@@ -1,0 +1,7 @@
+element_id,visual_region,observed_shape,relative_position,interpretive_role
+P01,center,black_pentagon,central,recognition_anchor
+P02,upper,black_polygon,above_center,outer_ball_patch
+P03,left,black_polygon,left_of_center,outer_ball_patch
+P04,right,black_polygon,right_of_center,outer_ball_patch
+P05,lower_left,black_polygon,below_left_of_center,outer_ball_patch
+P06,lower_right,black_polygon,below_right_of_center,outer_ball_patch
