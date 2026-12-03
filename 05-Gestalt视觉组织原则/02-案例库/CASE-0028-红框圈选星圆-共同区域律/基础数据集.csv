@@ -1,0 +1,7 @@
+element_id,region,shape_or_element,color,organization_note
+E01,inside_frame,star,green,leftmost
+E02,inside_frame,circle,blue_gray,second
+E03,inside_frame,circle,blue_gray,third
+E04,inside_frame,star,green,rightmost
+E05,group_boundary,rectangle_outline,red,contains_E01_to_E04
+E06,outside_frame,repeated_stars_and_circles,green_and_blue_gray,similarity_competing_with_region
