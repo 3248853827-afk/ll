@@ -1,0 +1,3 @@
+group_id,side,figure_configuration,visual_color,pan_position,visible_count
+G01,left,single_figure,white,higher,1
+G02,right,overlapping_group,dark,lower,
