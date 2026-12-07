@@ -1,0 +1,6 @@
+site_id,site_name,display_section,label_visible,photo_match_status,external_facts_verified
+MAYA-01,CALAKMUL,右侧中部,yes,unverified,no
+MAYA-02,PALENQUE,右侧下部,yes,unverified,no
+MAYA-03,TIKAL,底部中右,yes,unverified,no
+MAYA-04,COPÁN,底部左侧,yes,unverified,no
+MAYA-05,YAXHÁ,底部中左,yes,unverified,no
