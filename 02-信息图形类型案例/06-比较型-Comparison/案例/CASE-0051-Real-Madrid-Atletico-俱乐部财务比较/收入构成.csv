@@ -1,0 +1,9 @@
+club_id,club_name,revenue_category,percentage,unit,period,data_status
+RM,Real Madrid,Marketing,37,percent,2014-2015,image_transcription_unverified
+ATM,Atletico de Madrid,Marketing,21.6,percent,2014-2015,image_transcription_unverified
+RM,Real Madrid,Retransmissions,28,percent,2014-2015,image_transcription_unverified
+ATM,Atletico de Madrid,Retransmissions,25.8,percent,2014-2015,image_transcription_unverified
+RM,Real Madrid,Socios,26,percent,2014-2015,image_transcription_unverified
+ATM,Atletico de Madrid,Socios,13.6,percent,2014-2015,image_transcription_unverified
+RM,Real Madrid,Competitions sportives,9,percent,2014-2015,image_transcription_unverified
+ATM,Atletico de Madrid,Competitions sportives,38.7,percent,2014-2015,image_transcription_unverified
