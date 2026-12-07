@@ -1,0 +1,4 @@
+fact_id,field_name,value_numeric,value_text,unit,precision,source_status
+F01,budget,55,,million_USD,poster_rounded_number,image_transcription_unverified
+F02,mexico_release_date,,4 de octubre,day_month_no_year,image_transcription_unverified
+F03,festival_prize,,León de Oro en Festival de Cine de Venecia,statement_only,image_transcription_unverified
