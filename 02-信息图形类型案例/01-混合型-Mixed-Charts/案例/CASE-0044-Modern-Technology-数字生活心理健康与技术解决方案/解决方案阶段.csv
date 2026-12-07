@@ -1,0 +1,5 @@
+phase_id,order,english_title,zh_explanation,scope,safety_note
+P01,1,Gather,收集健康与行为数据,proposed,privacy_sensitive_requires_consent
+P02,2,Protect_Privacy_lockdown,本地处理与保护数据,proposed,security_claim_not_verified
+P03,3,Learn_Understanding_your_Normal,学习个体日常模式,proposed,algorithm_not_clinically_validated
+P04,4,Act_Gentle_nudges,提示或提醒,proposed_cropped,avoid_diagnosis_and_false_alarms
