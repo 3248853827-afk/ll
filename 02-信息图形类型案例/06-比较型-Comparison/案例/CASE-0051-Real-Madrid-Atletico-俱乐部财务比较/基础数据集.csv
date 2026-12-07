@@ -1,0 +1,11 @@
+club_id,club_name,metric_id,metric_name,value,unit,period,data_status
+RM,Real Madrid,members,会员人数,91846,person,,image_transcription_unverified
+ATM,Atletico de Madrid,members,会员人数,78097,person,,image_transcription_unverified
+RM,Real Madrid,revenue,营业收入,578,million_EUR,,image_transcription_unverified
+ATM,Atletico de Madrid,revenue,营业收入,161,million_EUR,,image_transcription_unverified
+RM,Real Madrid,net_profit,净利润,42,million_EUR,,image_transcription_unverified
+ATM,Atletico de Madrid,net_profit,13.1,million_EUR,,image_transcription_unverified
+RM,Real Madrid,net_debt,净债务,96,million_EUR,,image_transcription_unverified
+ATM,Atletico de Madrid,net_debt,368,million_EUR,,image_transcription_unverified
+RM,Real Madrid,club_valuation,俱乐部估值,2973,million_EUR,,image_transcription_unverified
+ATM,Atletico de Madrid,club_valuation,387,million_EUR,,image_transcription_unverified
