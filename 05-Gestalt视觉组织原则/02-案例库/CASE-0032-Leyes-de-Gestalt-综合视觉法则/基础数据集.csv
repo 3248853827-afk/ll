@@ -1,0 +1,8 @@
+module_id,spanish_label,chinese_meaning,visual_evidence,gestalt_rule,evidence_level
+M01,PROXIMIDAD,接近律,gray_white_circle_array,G01,observed
+M02,SEMEJANZA,相似律,alternating_square_grid,G02,observed
+M03,CONTINUIDAD,良好连续律,open_and_filled_circle_sequence,G03,observed
+M04,F.F FIGURA Y FONDO,图底关系,two_white_cats_and_dark_animal_like_central_shape,G11,observed
+M05,CIERRE,闭合律,hat_wearing_person_silhouette_and_explanation,G08,text_claim_only
+M06,EXPERIENCIA,经验影响,boxed_text_on_prior_experience,OTHER,text_claim_only
+M07,SIMETRIA Y ORDEN,对称与秩序,overlapping_symmetrical_circle_pattern,OTHER,observed
