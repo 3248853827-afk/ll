@@ -1,0 +1,5 @@
+topic_id,topic_es,topic_zh,zone,visual_focus,evidence_status
+ENV01,AIRE,空气污染,upper_left,industrial_and_traffic_emissions,image_transcription
+ENV02,ÁREAS VERDES,城市绿地,upper_right,zoning_and_green_area_access,image_transcription
+ENV03,AGUAS RESIDUALES,污水与处理,lower_left,wastewater_treatment_and_discharge,image_transcription
+ENV04,RESIDUOS SÓLIDOS,固体废弃物,lower_right,dumping_and_collection,image_transcription

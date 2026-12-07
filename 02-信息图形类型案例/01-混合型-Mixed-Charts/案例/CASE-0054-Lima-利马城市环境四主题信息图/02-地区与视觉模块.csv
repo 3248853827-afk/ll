@@ -1,0 +1,10 @@
+region_id,topic_id,label,figure_type,location_or_zone,quantitative_caution
+P01,ENV01,Distritos más contaminados,point_map,upper_center_left,地图点不提供经纬度或可靠区级全集
+P02,ENV02,Zonas donde no hay áreas verdes,point_map,upper_center_right,地图色块不是已核实分级设色量表
+P03,ENV03,Río Rímac y Río Huaycoloro,watercourse_map,lower_left,河流相关文字不能替代源水质监测
+P04,ENV04,Botaderos y residuos sólidos,city_zone_map,lower_right,地名部分小字需高清复核
+P05,ENV01,Contaminación del aire,circle_share,upper_left,扇区比例与工业类别非时间序列
+P06,ENV02,Zonificación de áreas verdes,bubble_arrow_chain,upper_right,圆大小可能编码面积但未校准
+P07,ENV03,Agua tratada vs sin tratamiento,pie,lower_left,比例类别要核对分母及配色
+P08,ENV04,Residuos sólidos,volume_bar_and_map,lower_right,垃圾总量和回收比例统计口径待核
+P09,ALL,City skyline and reflection,conceptual_illustration,center,城市倒影不代表负值或反向因果

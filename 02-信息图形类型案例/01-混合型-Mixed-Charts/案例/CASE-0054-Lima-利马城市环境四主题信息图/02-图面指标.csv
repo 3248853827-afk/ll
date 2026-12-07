@@ -1,0 +1,25 @@
+metric_id,topic_id,label_es,metric_zh,value,unit,qualifier,source_status
+E01,ENV01,Parque automotor,机动车空气污染源份额,88.42,percent,图面污染源分组比例分母待核,image_transcription_unverified
+E02,ENV01,Industrias fábricas y talleres,工厂与作坊空气污染源份额,11,percent,图面值近似需高清复核,image_transcription_unverified
+E03,ENV01,Otros,其他污染源份额,0.53,percent,图面值近似需高清复核,image_transcription_unverified
+E04,ENV01,vehículos de transporte público,公共交通车辆数量,32000,vehicles,图面标注约32000辆,image_transcription_unverified
+E05,ENV01,vehículos por cada 1000 habitantes,每千名居民的车辆数量,150,vehicles_per_1000_people,图面下方文字需复核完整车型和地域口径,image_transcription_unverified
+G01,ENV02,Zonificación Lima tiene,被划为绿地公共区域的面积,3207,hectare,被划定面积,image_transcription_unverified
+G02,ENV02,implementadas efectivamente,实际实施绿地面积,2700,hectare,实施面积,image_transcription_unverified
+G03,ENV02,hectáreas,余下绿地相关面积,244,hectare,该值对应哪条流向或子集尚需核图,image_transcription_uncertain
+G04,ENV02,parques zonales y metropolitanos,分区及都会公园数量,15,parks,图面标注数量,image_transcription_unverified
+G05,ENV02,áreas verdes por habitante,人均绿地面积示意目标值,8,square_meter_per_person,画面数字为8并标m²但语义需核对,image_transcription_uncertain
+G06,ENV02,áreas verdes por habitante,实际人均绿地面积,3.08,square_meter_per_person,图面数字3.08与人形图标,image_transcription_unverified
+W01,ENV03,Agua tratada y sin tratar,经处理污水比例,20,percent,比例扇区对应标签需原图复核,image_transcription_uncertain
+W02,ENV03,Agua sin tratamiento,未经处理污水比例,80,percent,图面标注80%且废水入海文字,image_transcription_unverified
+W03,ENV03,aguas residuales generadas,废水生成流量,20000,liter_per_second,主大数字图面写20000 litros por segundo,image_transcription_unverified
+W04,ENV03,plantas de tratamiento,污水处理厂数量,41,plant,主大数字图面写41,image_transcription_unverified
+W05,ENV03,agua tratada,已处理污水流量,3200,liter_per_second,圆形值3200,image_transcription_unverified
+W06,ENV03,agua reutilizada,再利用污水流量,1000,liter_per_second,圆形值1000,image_transcription_unverified
+W07,ENV03,vertimientos aguas residuales,未经授权废水排放点,140,discharges,数字与文字小字需要复核,image_transcription_uncertain
+W08,ENV03,tuberías clandestinas,隐蔽排水管道,500,pipes,图面标注500,image_transcription_unverified
+R01,ENV04,Generan,固体废物日生成量,7,thousand_ton,图面7 mil toneladas但时间单位未独立确定,image_transcription_unverified
+R02,ENV04,ser reciclada,回收比例,10,percent,图面10%标签口径需复核,image_transcription_uncertain
+R03,ENV04,botaderos en la ciudad,市内垃圾倾倒点,15,sites,图面15 botaderos,image_transcription_unverified
+R04,ENV04,están activos,仍活跃的垃圾倾倒点,10,sites,图面10 están activos,image_transcription_unverified
+R05,ENV04,puntos críticos,垃圾堆积问题点,45,sites,图面45 puntos críticos,image_transcription_unverified
