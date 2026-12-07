@@ -1,0 +1,15 @@
+threat_id,threat_type,english_label,zh_label
+N01,natural,Predation at sea,海上捕食
+N02,natural,Predation on the beach,沙滩捕食
+N03,natural,Floods,洪水
+H01,human,Bycatch in fishing gear,渔具兼捕
+H02,human,Ingestion of plastic or other debris,误食塑料或碎屑
+H03,human,Direct harvest,直接捕捞
+H04,human,Poaching of juveniles for pet trade,盗捕幼龟作为宠物
+H05,human,"Contamination (oil spills, chemical spills, etc)",石油或化学品污染
+H06,human,Entanglement in fishing gear and marine debris,缠绕渔具和海洋垃圾
+H07,human,Boat strikes,船舶撞击
+H08,human,Destruction or modification of foraging areas and nesting grounds,觅食地和筑巢地被破坏或改造
+H09,human,Disturbance caused by increased human activities on beaches,海滩人类活动干扰
+H10,human,Obstacles on the beach,海滩障碍
+H11,human,Disorientation due to light pollution,光污染致迷航
