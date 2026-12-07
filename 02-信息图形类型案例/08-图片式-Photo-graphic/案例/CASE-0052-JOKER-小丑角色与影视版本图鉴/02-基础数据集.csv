@@ -1,0 +1,9 @@
+topic_id,topic_name,content_kind,visual_zone,source_status
+T01,影片标题与中心新闻标题,headline,middle_top,image_transcription
+T02,上映制作资料,film_metadata,upper_left,image_transcription
+T03,角色来源与灵感,reference_notes,upper_right,image_transcription
+T04,角色处境及故事梗概,narrative,top_arc,image_transcription
+T05,心理描写标签,editorial_character_profile,center_mid,image_transcription
+T06,动画版本,animated_versions,lower_mid,image_transcription
+T07,真人演绎版本,live_action_versions,bottom,image_transcription
+T08,两侧巨大对视肖像,expressive_illustration,side_columns,image_observation
