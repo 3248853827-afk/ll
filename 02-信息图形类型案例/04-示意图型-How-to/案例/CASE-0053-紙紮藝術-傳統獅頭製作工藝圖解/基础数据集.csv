@@ -1,0 +1,10 @@
+module_id,module_label,content_kind,visual_zone,evidence_status
+M01,紙紮藝術 标题,headline,top_center,image_transcription
+M02,北獅與南獅發源地,geographic_context,upper_left,image_transcription
+M03,地域点位与狮种说明,geographic_context,left_middle,image_observation
+M04,做獅頭的繁忙月份,seasonal_bubble_graph,upper_right,image_transcription
+M05,製作獅頭的細節,materials_and_form,upper_middle_right,image_transcription
+M06,製作獅頭工序,howto_section,middle_and_lower,image_transcription
+M07,左半彩色狮头成品,finished_object,central_left,image_observation
+M08,右半狮头骨架和表面纸层,structural_cutaway,central_right,image_observation
+M09,双侧手部工序和工具,action_illustrations,side_and_bottom,image_observation

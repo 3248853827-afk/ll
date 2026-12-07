@@ -1,0 +1,10 @@
+element_id,module_id,visual_form,information_role,quantitative_interpretation,source_status
+V01,M02,中国形状地图与彩色定位点,北狮与南狮地域背景,unverified_point_locations,image_observation
+V02,M03,下方区域地图与定位点,两类狮艺背景补充,unverified_point_locations,image_observation
+V03,M04,大小不同且相互叠压的圆列,旺季月份的视觉提示,scale_and_values_unreadable,image_observation
+V04,M05,密集小圆点排列,制作细节或材质示例,no_confirmed_counting_unit,image_observation
+V05,M05,大小相近圆片排列,部件或纸材样态示例,no_confirmed_counting_unit,image_observation
+V06,M05,叠层纸片透视图,材料叠层展示,no_confirmed_quantity_scale,image_observation
+V07,M07,鲜红彩色狮头左半,成品造型颜色纹饰,nonquantitative,image_observation
+V08,M08,浅褐竹篾狮头右半,结构剖解与层次,nonquantitative,image_observation
+V09,M09,手势工具小图和文字块,制作操作示意,nonquantitative,image_observation

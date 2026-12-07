@@ -1,0 +1,12 @@
+action_id,module_id,phase_group,observed_action,visual_location,order_status,evidence_status
+A01,M06,frame_work,手持竹篾弯曲成弧,right_upper,phase_inferred,image_observation
+A02,M06,frame_work,双手交叉固定竹篾,right_upper_mid,phase_inferred,image_observation
+A03,M06,frame_work,制作较大弧形骨架,right_middle,phase_inferred,image_observation
+A04,M06,frame_work,搭接立体曲面竹篾骨架,right_middle_lower,phase_inferred,image_observation
+A05,M06,surface_and_assembly,左侧展示局部饰件和覆面,left_upper_mid,phase_inferred,image_observation
+A06,M06,surface_and_assembly,左侧双手处理弧形构件,left_middle_lower,phase_inferred,image_observation
+A07,M06,paper_work,两手展开薄片,right_lower_center,phase_inferred,image_observation
+A08,M06,paper_work,持工具裁切或修整纸片,right_lower,phase_inferred,image_observation
+A09,M06,paper_work,双手调整椭圆形纸片,bottom_left_center,phase_inferred,image_observation
+A10,M06,paper_work,双手固定狭长纸材,bottom_center,phase_inferred,image_observation
+A11,M06,adhesive_work,使用刷子在浅盘内调匀或刷涂物料,bottom_right,phase_inferred,image_observation
