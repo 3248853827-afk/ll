@@ -1,0 +1,9 @@
+record_id,country,year,metric,value,unit,evidence_status
+W01,United States,2010,women_share_labor_force,46.7,percent,visual_transcription_unverified
+W02,United States,1971,women_share_labor_force,38.2,percent,visual_transcription_unverified
+W03,Japan,2010,women_share_labor_force,42.2,percent,visual_transcription_unverified
+W04,Japan,1971,women_share_labor_force,38.4,percent,visual_transcription_unverified
+W05,France,2010,women_share_labor_force,48.1,percent,visual_transcription_unverified
+W06,France,1971,women_share_labor_force,37.0,percent,visual_transcription_unverified
+W07,Germany,2010,women_share_labor_force,45.6,percent,visual_transcription_unverified
+W08,Germany,1971,women_share_labor_force,36.8,percent,visual_transcription_unverified
