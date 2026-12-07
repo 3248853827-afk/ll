@@ -1,0 +1,10 @@
+visual_id,topic_id,visual_form,location_role,visual_zone,caution
+V01,D01,location_map,Popayán地点参照,top_center,地理描绘不能还原精确定位坐标
+V02,D01,aerial_photo_with_marker,候车站周围环境及位置标记,upper_right,航拍红色标记不是统计热度
+V03,D01,street_photos,场地现况摄影,upper_left_and_mid_left,照片不能独立验证安全或使用频率
+V04,D02,activity_pictograms,人群互动及活动类别,upper_right_middle,图符个数不代表活动人数
+V05,D03,mode_pictograms,步行公交自行车私车等交通方式,central_lower,图符尺寸不代表实际交通方式占比
+V06,D03,sketch_road_and_bus_stop,街道线路与候车设施示意,lower_left,道路示意没有比例尺
+V07,D04,central_circular_site_photo,公交站棚为叙事核心,mid_right,圆形是照片裁切和主题焦点不是饼图
+V08,D04,design_icons_and_street_photos,舒适度与空间形象问题及改善示意,lower_right,建议性图标不等于已实施工程
+V09,ALL,diagonal_lines_and_radial_labels,导视与四类评估维度的联系,full_page,斜线不对应客流大小和因果量值

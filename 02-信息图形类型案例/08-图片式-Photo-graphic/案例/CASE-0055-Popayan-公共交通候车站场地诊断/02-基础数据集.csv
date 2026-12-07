@@ -1,0 +1,5 @@
+topic_id,topic_es,topic_zh,visual_region,record_kind,evidence_status
+D01,FACTORES PERCEPTUALES,场地感知因素,top_and_left,qualitative_observations,image_transcription
+D02,USOS Y ACTIVIDADES,使用方式与公共活动,upper_right_and_center,qualitative_observations,image_transcription
+D03,CONEXIONES,交通联系与通达性,center_and_lower_left,qualitative_observations,image_transcription
+D04,CONFORT E IMAGEN,舒适性与场地形象,lower_right,qualitative_observations,image_transcription
