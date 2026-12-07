@@ -1,0 +1,10 @@
+record_id,metric_group,category,value,unit,evidence_status
+S01,top_store_visits,Co.opmart,24,percent,poster_transcription_unverified
+S02,top_store_visits,Winmart,16,percent,poster_transcription_unverified
+S03,top_store_visits,Bach_Hoa_Xanh,15,percent,poster_transcription_unverified
+S04,top_store_visits,Winmart_plus_label_requires_check,11,percent,poster_transcription_unverified
+S05,top_store_visits,Big_C,9,percent,poster_transcription_unverified
+R01,modern_trade_reason,Diverse_food,72,percent,poster_transcription_unverified
+R02,modern_trade_reason,Good_location,66,percent,poster_transcription_unverified
+R03,modern_trade_reason,Unique_product_handling,63,percent,poster_transcription_unverified
+E01,ecommerce,EC_users,11,percent,poster_transcription_unverified
