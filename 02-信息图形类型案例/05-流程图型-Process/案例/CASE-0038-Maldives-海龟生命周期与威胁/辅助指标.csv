@@ -1,0 +1,5 @@
+metric_id,context,metric,value,numerator,denominator,unit,source_status
+M01,hatchlings,stated_natural_survival_fraction,0.001,1,1000,proportion,poster_statement_unverified
+M02,juveniles,stated_natural_survival_fraction,0.1,10,100,proportion,poster_statement_unverified
+M03,mating,stated_reproduction_interval_min,1,,,years,poster_statement_unverified
+M04,mating,stated_reproduction_interval_max,3,,,years,poster_statement_unverified
