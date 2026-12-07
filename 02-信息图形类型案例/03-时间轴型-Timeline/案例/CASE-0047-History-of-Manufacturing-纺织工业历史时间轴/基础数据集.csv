@@ -1,0 +1,8 @@
+node_id,year_label,person_or_subject,technology_or_event,visual_position,evidence_status
+T01,1742,Cotton Mills,Cotton mills opened in England,top_left,poster_claim_requires_historical_verification
+T02,1764,James Hargreaves,Spinning Jenny,upper_right,poster_label
+T03,unclear_17xx,Richard Arkwright,Water Frame,upper_left,year_unreadable_requires_original
+T04,1779,Samuel Crompton,Spinning Mule,middle_right,poster_label
+T05,1785,Edmund Cartwright,Power Loom,middle_left,poster_label
+T06,1792,Eli Whitney,Cotton Gin,lower_right,poster_label
+T07,1825,Brownsfield Mill Manchester,Industrial Mill Architecture,bottom_left,poster_label
