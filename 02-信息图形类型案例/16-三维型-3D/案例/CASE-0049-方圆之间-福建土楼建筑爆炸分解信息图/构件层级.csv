@@ -1,0 +1,10 @@
+component_id,parent_id,structural_scope,visual_evidence,semantic_role,verification
+B00,,福建土楼总体,中央圆形建筑爆炸图,root,visible_subject
+B01,B00,上部屋面环,上端黑色同心檐口与红色屋面,roof_group,observed_generalized
+B02,B00,环形上层结构,屋顶下方多个错开的环形楼层,upper_ring_structure,observed_generalized
+B03,B00,围护墙体,中间白色外墙与黑色环形墙体,wall_shell,observed_generalized
+B04,B00,内部楼层与走廊,内侧多层环形与梁柱线框,interior_circulation,observed_generalized
+B05,B00,中庭空间,圆形中央空场及内圈,central_courtyard,observed_generalized
+B06,B00,下部架构,下半部黑色构架与环状叠层,lower_structural_frame,observed_generalized
+B07,B00,地面与底部平面,底部圆形放射状构件图,base_and_layout,observed_generalized
+B08,B00,局部附属结构,红色突出体量与楼梯入口状构件,attached_elements,identity_requires_original_plan
