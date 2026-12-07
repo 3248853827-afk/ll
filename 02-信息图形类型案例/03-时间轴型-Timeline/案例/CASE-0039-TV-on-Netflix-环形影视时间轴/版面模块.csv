@@ -1,0 +1,5 @@
+region_id,position,item_numbers,visible_title,content_role,visual_form
+R01,top_left,5,VOLVO V70,product_recommendation,image_and_text
+R02,top_mid,6,TRADER JOE'S FROZEN FOOD,food_recommendation,photo_and_description
+R03,center,7-13,TV ON NETFLIX,circular_year_labeled_media_timeline,images_and_radial_year_labels
+R04,bottom,14,GIFT BOOKS,age_grouped_book_recommendations,book_spines_and_text
