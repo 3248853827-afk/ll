@@ -1,0 +1,4 @@
+module_id,english_term,chinese_term,visible_structure,gestalt_relation,evidence_level
+M01,SYMMETRICAL,对称平衡,two_white_stars_mirrored_across_center_bar,G05_G02_G01,observed
+M02,ASYMMETRICAL,非对称平衡,two_white_stars_offset_across_center_bar,G05_G02_G01,observed
+M03,RADIAL,放射式平衡,white_stars_around_central_empty_space,G05_G02_G01,observed
