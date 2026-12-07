@@ -1,0 +1,6 @@
+legend_id,legend_text,start_year,end_year,legend_kind,source_status
+L01,weimar,1919,1925,period,visual_transcription
+L02,dessau,1925,1932,period,visual_transcription
+L03,berlin,1932,1933,period,visual_transcription
+L04,male,,,sex_label,visual_transcription
+L05,female,,,sex_label,visual_transcription
