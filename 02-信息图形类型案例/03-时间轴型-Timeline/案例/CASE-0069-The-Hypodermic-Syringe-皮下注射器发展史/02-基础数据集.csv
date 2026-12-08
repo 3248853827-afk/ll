@@ -1,0 +1,12 @@
+event_id,year_as_printed,person_or_org_as_printed,development_as_printed,evidence_status,notes
+"E01","1844","Francis Rynd","invented hollow needle","image_transcription_unverified","图面称都柏林Mercer医院的爱尔兰医生发明中空针；具体首创界定待查"
+"E02","1853","Charles Gabriel Pravaz","first metal syringe","image_transcription_unverified","图面称法国外科医生研制第一支金属注射器"
+"E03","1853","Alexander Wood","subcutaneous injection with morphine","image_transcription_unverified","图面称苏格兰医生设计皮下注射法并首先用注射器注射吗啡；与其他历史归属争议需核"
+"E04","1869","Hermann Wülfing","all-glass syringe","image_transcription_unverified","图面称德国仪器制造者制作第一支全玻璃注射器；姓名转录需核"
+"E05","1900","","glass syringe commonplace","image_transcription_unverified","约1900年前后玻璃注射器普及；图面另述更容易清洗的玻璃活塞"
+"E06","1950","Arthur E. Smith","eight patents on disposable syringes","image_transcription_unverified","图面称1950年取得8项一次性注射器专利；缺可核专利号"
+"E07","1954","Becton Dickinson Co.","mass production of glass disposable syringes","image_transcription_unverified","原图涉及为Salk脊髓灰质炎疫苗接种生产玻璃一次性注射器"
+"E08","1955","Bislaw Roehr","plastic disposable syringe","image_transcription_unverified","图面称开发替代标准玻璃注射器的塑料一次性注射器；人名低置信"
+"E09","1956","Colin Murdoch","plastic disposable syringe in New Zealand","image_transcription_unverified","图面称新西兰药剂师发明迄今仍使用的塑料一次性注射器"
+"E10","1961","Becton Dickinson Co.","BD Plastipak first plastic disposable syringe","image_transcription_unverified","原图记载首款塑料一次性注射器BD Plastipak"
+"E11","2001","Marc Koska","auto-disable syringe K1","image_transcription_unverified","图面称K1一次性自毁注射器用于减少交叉感染，存在以往年份/首创口径待核"
