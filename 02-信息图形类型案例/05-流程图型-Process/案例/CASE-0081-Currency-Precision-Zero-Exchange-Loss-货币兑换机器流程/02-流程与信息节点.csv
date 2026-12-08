@@ -1,0 +1,10 @@
+node_id,label_en,zh,stage,visual_zone,function_or_claim,caution
+"P01","Input vs. Output Integrity","输入与输出金额完整性核验","input","左上美元纸币进入漏斗","USD输入与EUR/JPY等结果比较","图中未给真正交易明细及金额"
+"P02","ROE: Daily Rate of Exchange Check","每日汇率核验","validation","右上圆形仪表与ROE文字","按当前市场汇率检查跨币种兑换","无实际基准汇率、报价时间和来源"
+"P03","AUDIT: Spotting Conversion Errors","审计和兑换差错识别","validation","右上AUDIT标注及机箱圆环","发现自动系统错误和新增罚金","无审计规则和样本明细"
+"P04","PARITY: Matching Base vs. Paid Currency","基础与支付货币一致性核验","validation","左中PARITY及天平图标","确认初始票价与最终支付币种对应","图面左下有近似重复阐述，不重复计作新的步骤"
+"P05","Eliminating Fare Discrepancies","消除票价差额","processing","左下内部齿轮、钞票纸带","关注因跳过票价航段/重新计费导致的差额","宣称账单差额可超过$2,000，未给样本证据"
+"P06","Currency Converter","兑换处理与机制示意","conversion","机器中央发光齿轮与货币处理舱","把输入货币经过处理后输出其他币种","非真实机械兑换过程，具有隐喻性质"
+"P07","The Final Outcome","最终输出","output","右侧欧元符号及日元符号、箭头、底部纸带","多币种结果与报告输出","图面不证明财务结算已发生"
+"P08","RESULT: 100% Financial Transparency","结果：100%财务透明","claim","右下结果栏","声称每一笔支出可见","未给可审计审查范围和计算口径"
+"P09","Zero Exchange Loss","结果：零汇兑损失","claim","右下结论文字","声称采用审计使票值回收最高达40%","40%与零损失均为未经验证的宣传性效果"
