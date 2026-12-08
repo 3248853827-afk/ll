@@ -1,0 +1,10 @@
+event_id,date_label,approx_sort_key,title_original,zh_topic,visual_anchor,evidence_grade,verification_warning
+"E01","4000 B.C.","-4000","Ancient Pictogram","早期图像符号","左侧红色时间轴起点与图形符号列","original_poster","exact_date_unverified"
+"E02","11th century","1000-1099","Bi Sheng Movable Type","毕昇泥活字","1450区块内部的并列补充说明","original_poster","placed_under_1450_layout_not_same_year"
+"E03","1450","1450","Gutenberg Movable Type","古腾堡活字印刷","红色折线顶部转角及人物肖像","original_poster","historical_details_need_sources"
+"E04","1737","1737","Standardize Font Size","字体尺寸标准化；Fournier","顶部横轴右端","original_poster","historical_details_need_sources"
+"E05","1798","1798","Iron Printing Press","铁制印刷机","右侧竖向粗红条靠上","original_poster","historical_claim_needs_verification"
+"E06","1893","1893","First Monotype Machine","Monotype机械排字技术","右侧红线竖向标注靠下","original_poster","year_and_priority_needs_verification"
+"E07","1919","1919","Bauhaus Movement","包豪斯运动","中下部折线向左的转折区及历史图","original_poster","movement_vs_typography_inference"
+"E08","1990","1990","Digital Desktop Publishing","数字桌面出版","底部水平朱红色区域左侧","original_poster","not_necessarily_original_invention_year"
+"E09","21st Century","2001+","Modern Graphic Design","现代平面设计","时间轴右下终点","original_poster","period_not_single_year"
