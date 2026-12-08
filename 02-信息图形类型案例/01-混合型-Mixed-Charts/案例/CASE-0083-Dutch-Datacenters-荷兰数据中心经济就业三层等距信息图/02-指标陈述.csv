@@ -1,0 +1,9 @@
+metric_id,value_as_printed,unit_type,source_text,zh_summary,topic,limitation,status
+"M01","100%","百分比","OF DUTCH CITIZENS — Work, learn and connect via data center services","荷兰公民通过数据中心服务工作、学习和连接","national_users","海报范围未列明具体统计定义及数据源","poster_claim"
+"M02","60%","GDP比例","GDP in the Netherlands is driven by digital","荷兰GDP被数字化驱动的比例","digital_economy","“驱动”缺失经济学核算口径，不能当作数据中心GDP贡献率","poster_claim"
+"M03","2.1 million","就业人数","JOBS are dependent on digital services","依赖数字服务的工作岗位","digital_jobs","依赖数字服务≠全部是数据中心直接就业；年份统计口径未明确","poster_claim"
+"M04","109,000","技术岗位","TECH JOBS created because of excellent digital infrastructure","图称数字基础设施带来10.9万个技术岗位","tech_jobs","未区分直接/间接/诱发就业，未核官方就业报告","poster_claim"
+"M05","46%","就业增速","JOB GROWTH expected in colocation data centers","预计托管型数据中心岗位增长46%","job_growth","预测值；未说明预测基期及时间跨度","poster_forecast"
+"M06","64%","就业增速","and 64% for hyperscalers","预计超大规模数据中心岗位增长64%","job_growth","预测值；不能视为已实现增长率","poster_forecast"
+"M07","11,000","就业人数","JOBS in and around data center facilities in 2020","2020年数据中心设施内及周边就业约1.1万人","direct_area_jobs","时间为2020年，不等同2026年就业现况","poster_claim"
+"M08","Career Potential","定性判断","Diversity and inclusivity high on the agenda for data centers","职业前景与多样性包容性议题","career","非可测数值，需与招聘和薪资资料另核","poster_qualitative"
