@@ -1,0 +1,8 @@
+element_id,element,visible_form,role,limit
+"L01","折角粗红色时间路径","朱红色厚矩形折线，先横向后围折再延伸至底部","连接年代节点与版面分区","nonlinear_interval"
+"L02","古腾堡大幅肖像","左下大号复古黑白线刻肖像","历史人物主视觉锚","illustration_not_data"
+"L03","Giambattista Bodoni肖像","画面中右中号黑白版画人像","字体历史人物视觉辅锚","illustration_not_data"
+"L04","历史印刷场景图","右下黑白室内工坊版画","技术语境补充","historical_scene_source_unverified"
+"L05","字体风格样本","Black Letter、衬线字与底部书法装饰标题","字体演变的形式提示","style_examples_not_quantitative"
+"L06","不同字阶说明文字","暗红小标题+黑色正文，红条上年代","组织事件释义","some_small_text_ambiguous"
+"L07","留白与纸张色","暖奶油背景、很少装饰纹理","提升高密文字可读性","none"
