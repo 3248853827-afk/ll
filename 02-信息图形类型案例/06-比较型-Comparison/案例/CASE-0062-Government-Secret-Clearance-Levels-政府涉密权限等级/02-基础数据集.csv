@@ -1,0 +1,5 @@
+rank_top_to_bottom,code,english_level,chinese_label,color_role,printed_access_description,printed_examples,evidence_status,notes
+1,TS,TOP SECRET,绝密,navy,"Access to the most sensitive classified information","National security; Intelligence sources; Critical programs",printed_unverified,"示意等级文字；不能代替具体司法辖区的官方权限规则"
+2,S,SECRET,机密,sage,"Access to classified information that could cause serious damage if disclosed","Military operations; Diplomatic information; Sensitive projects",printed_unverified,"图面说法，未核查官方制度"
+3,C,CONFIDENTIAL,秘密,coral,"Access to information that could cause damage if disclosed","Internal reports; Privacy data; Security procedures",printed_unverified,"图面说法，未核查官方制度"
+4,U,UNCLASSIFIED,非密,gold,"No formal clearance required","Public information; Routine correspondence; General documents",printed_unverified,"非密分类并不表示所有资料可不受限制访问"
