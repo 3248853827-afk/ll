@@ -1,0 +1,10 @@
+tip_id,original_phrase,zh_summary,metaphor_element,visual_location,design_function,confidence
+"TIP01","Write a killer headline","写一个有冲击力的标题","hat","帽子正面","标题突出主题","高"
+"TIP02","Create for your target audience","为目标受众设计","eyes","眼镜/眼睛周围","根据受众选择信息语言","中：图中文字CREATE 4 YOUR与TARGET AUDIENCE分列，组合解读"
+"TIP03","Stick to a single topic","聚焦单一主题","nose","鼻梁/鼻尖","保持叙事主题集中","高"
+"TIP04","Don't overload graphics with text","不要让图形承载过多文字","ear","右侧耳朵说明","控制文字密度","高"
+"TIP05","Info should flow like a good story","让信息像好故事一样流动","mustache","有鱼群游动的胡须","连贯安排阅读顺序","高"
+"TIP06","White space (leave plenty)","保留充足留白","outside","人物左右外侧（白空间提示出现多处）","减少视觉拥挤","高"
+"TIP07","Smallest font size must be legible","确保最小字号仍可辨认","lower_right","人物右下、领结旁注释","兼顾字号与可读性","高"
+"TIP08","Include your brand/logo","加入品牌或标志","badge","人物胸前图章","保留视觉品牌识别","高"
+"TIP09","Cite sources","注明资料来源","bow_tie","粉色领结及下方URL示意","提升资料可追溯性","高"
