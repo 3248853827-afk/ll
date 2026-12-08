@@ -1,0 +1,12 @@
+record_id,module,label_de,meaning_zh,numeric_value,unit,evidence_status,caveat
+AV65-01,顶部叶片,Avocadoblätter in mexikanischen Küche,牛油果叶用于墨西哥料理,,,printed_unverified,文化描述来源未核
+AV65-02,墨西哥国旗,Mexiko größter Erzeuger und Exporteur,墨西哥为主要生产与出口国,,,printed_unverified,无统计年份
+AV65-03,钾元素,12.5 Prozent mehr Kalium pro Gramm als Bananen,每克钾含量比香蕉高的图面主张,12.5,percent,printed_unverified,营养口径未核
+AV65-04,树木与大数字,1 Baum bis zu 500 Früchte im Jahr,单树每年最多500果,500,fruit_per_tree_per_year_max,printed_unverified,不是平均产量
+AV65-05,果核饼图,80 Prozent Hass Weltproduktion,海报声称Hass占世界产量80%,80,percent,printed_unverified,无年份来源
+AV65-06,右上粉红圆徽,3 Avocado-Typen,本图展示3种类型,3,types,layout_observation,非全部商业品种数
+AV65-07,右侧上部,MEXIKO,墨西哥类型,,,printed_unverified,简化品种介绍
+AV65-08,右侧中部,GUATEMALA,危地马拉类型,,,printed_unverified,简化品种介绍
+AV65-09,右侧下部,KARIBIK,加勒比类型,,,printed_unverified,简化品种介绍
+AV65-10,左侧果内,Alligatorbirne Butterfrucht,牛油果别名,,,printed_unverified,文化名词
+AV65-11,左侧果内,Reife Avocados sollen auf Druck etwas nachgeben,成熟果略有弹性,,,printed_unverified,日常建议非实验
