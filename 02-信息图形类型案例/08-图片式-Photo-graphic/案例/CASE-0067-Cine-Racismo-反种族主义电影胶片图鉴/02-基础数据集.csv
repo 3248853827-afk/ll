@@ -1,0 +1,9 @@
+record_id,title_as_printed,film_english_title,year_as_printed,director_as_printed,position,transcription_confidence,evidence_status
+"F01","Adivina quién viene a cenar esta noche?","Guess Who's Coming to Dinner","1967","Stanley Kramer","filmstrip upper","high","visible_image_not_independently_verified"
+"F02","12 años de esclavitud","12 Years a Slave","2013","Steve McQueen","filmstrip upper","high","visible_image_not_independently_verified"
+"F03","Crash","Crash","2004","Paul Haggis","filmstrip middle","medium","visible_image_not_independently_verified"
+"F04","Mississippi en llamas","Mississippi Burning","1988","Alan Parker","filmstrip middle","medium","visible_image_not_independently_verified"
+"F05","Diarios de la calle","Freedom Writers","2007","Richard LaGravenese","filmstrip middle","high","visible_image_not_independently_verified"
+"F06","El mayordomo de la Casa Blanca","The Butler","2013","Lee Daniels","filmstrip lower","high","visible_image_not_independently_verified"
+"F07","Historia americana X","American History X","1998","Tony Kaye","filmstrip lower","high","visible_image_not_independently_verified"
+"F08","Malcolm X","Malcolm X","1992","Spike Lee","filmstrip bottom","medium","visible_image_not_independently_verified"
