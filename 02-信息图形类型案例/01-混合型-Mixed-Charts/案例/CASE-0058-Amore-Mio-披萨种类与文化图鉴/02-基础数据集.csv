@@ -1,0 +1,7 @@
+record_id,module,item,value,unit,evidence_status,note
+P58-001,中心拼盘,可见三角披萨单元,8,slice,layout_observation,设计构图计数非市场占比
+P58-002,右侧历史红栏,1830年,1830,year,printed_unverified,历史陈述未独立考证
+P58-003,右侧红栏,30%标注,30,percent,printed_unverified,调查分母及年份未核实
+P58-004,左上信息卡,МАРГАРИТА,,none,printed_unverified,玛格丽特标题
+P58-005,右侧外形栏目,Кальцоне,,none,printed_unverified,Calzone外形图
+P58-006,底部制作栏目,烤炉及烘烤过程,,none,layout_observation,局部工序示意并非统计值
