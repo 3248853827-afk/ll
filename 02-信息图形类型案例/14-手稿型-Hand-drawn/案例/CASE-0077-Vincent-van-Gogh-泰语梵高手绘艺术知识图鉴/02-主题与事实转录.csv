@@ -1,0 +1,11 @@
+record_id,source_phrase_or_symbol,zh_summary,zone,visual_cue,interpretation_limit,evidence_status
+"F01","Vincent van Gogh","人物名称","centre","中央画家正面半身像，草帽、金色胡须、蓝色上衣","可见文本及形象","direct"
+"F02","เกิด 1853 ... ที่ เนเธอร์แลนด์","出生1853年；荷兰","top_right","婴儿襁褓、荷兰三色旗与星形","图面文字概述；完整泰语小字不逐字重构","poster_claim"
+"F03","ตาย 1890 อายุ 37 ปี","1890年去世；图面写37岁","top_left","画家自画像、抽烟斗及注释","原图陈述；未外部核查","poster_claim"
+"F04","วาด self portrait ทั้งหมด 36 รูป ใน 10 ปี","十年间创作36幅自画像","upper_left","戴帽自画像旁注释","原图数字；需明确自画像计数口径","poster_claim"
+"F05","sketch 2,100 ... paint 860","十余年间约2,100件素描/绘画研究及860幅油画","middle_left","调色盘、画笔与数字文字块","原图可辨数字，分类用语可能有歧义","poster_claim_ambiguous"
+"F06","耳朵相关轶事","画面以耳朵图案、盒子图案提示梵高耳朵事件","middle_right","耳朵示意与长方盒、泰语说明","不独立推断具体事件过程或细节","visual_only"
+"F07","Starry Night","《星月夜》作品及创作相关文字","lower_left","漩涡夜空、月亮、村庄与柏树","仅确认作品名及示意场景，泰文解释细节不全部可辨","direct_partial"
+"F08","ภาพพิมพ์จากญี่ปุ่น","日本浮世绘/版画对画家艺术表达的影响","lower_right","蓝绿大浪与日本旗图标","按图面可辨主题概括，影响程度未核","poster_claim"
+"F09","SUNFLOWERS ... 12 ... 5 ... 7","向日葵题材作品总计12幅；巴黎5幅、阿尔勒7幅","bottom_right","向日葵花束及分组数字","这是一套图面口径，需查明系列作品认定与统计范围","poster_claim"
+"F10","Ueoo Pooh @ Pop Art Studio","图面左下署名或社交标记","bottom_left","手写签名","作者与发布平台尚未独立确认","visible_attribution"
