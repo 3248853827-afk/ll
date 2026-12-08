@@ -1,0 +1,7 @@
+step_no,english_step,chinese_step,visual_icon,evidence_status,notes
+1,SUBMIT APPLICATION,提交申请,"application document",visible_label,阶段下方原图含TEXT PLACEHOLDER GOES HERE占位符
+2,BACKGROUND INVESTIGATION,背景调查,"fingerprint and magnifier",visible_label,阶段下方原图含TEXT PLACEHOLDER GOES HERE占位符
+3,INTERVIEW,面试,"two persons at a desk",visible_label,阶段下方原图含TEXT PLACEHOLDER GOES HERE占位符
+4,ADJUDICATION,审核裁定,"checklist and approval",visible_label,阶段下方原图含TEXT PLACEHOLDER GOES HERE占位符
+5,CLEARANCE GRANTED,获批权限,"padlock and credential",visible_label,阶段下方原图含TEXT PLACEHOLDER GOES HERE占位符
+6,CONTINUOUS RE-EVALUATION,持续复核,"circular arrows",visible_label,阶段下方原图含TEXT PLACEHOLDER GOES HERE占位符
