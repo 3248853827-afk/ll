@@ -1,0 +1,27 @@
+square_no,entry_name,topic_category,square_kind,source_status,notes
+1,,,start,unlabeled,仅有数字棋格；不补造文化名称
+2,,,path,unlabeled,仅有数字棋格；不补造文化名称
+3,,,path,unlabeled,仅有数字棋格；不补造文化名称
+4,PITAHAYA,水果,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+5,TAMAL,食物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+6,PIÑATAS,节庆游戏,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+7,TAPIR,动物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+8,,,path,unlabeled,仅有数字棋格；不补造文化名称
+9,ZAPOTE NEGRO,水果,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+10,,,path,unlabeled,仅有数字棋格；不补造文化名称
+11,TACO,食物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+12,,,path,unlabeled,仅有数字棋格；不补造文化名称
+13,MATRACA,传统玩具,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+14,,,path,unlabeled,仅有数字棋格；不补造文化名称
+15,QUETZAL,动物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+16,MAMEY Y CHICOZAPOTE,水果,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+17,MOLE,食物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+18,LOTERÍA,传统游戏,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+19,,,path,unlabeled,仅有数字棋格；不补造文化名称
+20,LOBO GRIS,动物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+21,TUNA,水果,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+22,CHILES EN NOGADA,食物,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+23,BALERO,传统玩具,path,visible_label,标签可见且对应棋格；描述内容待源文复核
+24,,,path,unlabeled,仅有数字棋格；不补造文化名称
+25,,,path,unlabeled,仅有数字棋格；不补造文化名称
+26,JAGUAR,动物,finish,visible_label,标签可见且对应棋格；描述内容待源文复核
