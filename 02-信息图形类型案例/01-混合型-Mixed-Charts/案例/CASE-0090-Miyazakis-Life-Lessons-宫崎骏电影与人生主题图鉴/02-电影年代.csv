@@ -1,0 +1,12 @@
+id,year,title_en,title_zh,zone,theme_inferred,visual_character,caveat
+"F01","1984","Nausicaä of the Valley of the Wind","风之谷","左上","courage;peace;nature preservation","漫画风景/飞行器/娜乌西卡","1984作品早于吉卜力工作室创立；归入宫崎骏影片序列而非自动算作吉卜力出品"
+"F02","1986","Castle in the Sky","天空之城","右上","courage;friendship","飞行人物与天空","年代与内容取自图面"
+"F03","1988","My Neighbor Totoro","龙猫","左上中","kindness;growth;nature preservation","龙猫与孩童","年代与内容取自图面"
+"F04","1989","Kiki's Delivery Service","魔女宅急便","右上中","growth;independence","琪琪与猫","年代与内容取自图面"
+"F05","1992","Porco Rosso","红猪","左中","courage;peace","飞行器/波鲁克","年代与内容取自图面"
+"F06","1997","Princess Mononoke","幽灵公主","右中","nature preservation;courage;peace","阿席达卡/山兽与角色","年代与内容取自图面"
+"F07","2001","Spirited Away","千与千寻","左中","growth;kindness;courage","千寻、无脸男、白龙等","年代与内容取自图面"
+"F08","2004","Howl's Moving Castle","哈尔的移动城堡","右中下","love;kindness;peace","哈尔/苏菲/移动城堡相关人物","年代与内容取自图面"
+"F09","2008","Ponyo","崖上的波妞","左下","love;kindness;nature preservation","波妞跃动形象","年代与内容取自图面"
+"F10","2013","The Wind Rises","起风了","左下","love;peace;growth","飞机工程师/飞行主题人物","年代与内容取自图面"
+"F11","2023","The Boy and the Heron","你想活出怎样的人生","右下","growth;love;peace","少年与苍鹭形象","图中英文标题；各地中文译名有差异"
