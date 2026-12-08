@@ -1,0 +1,6 @@
+symptom_id,ko_phrase,zh_summary,face_icon,visual_cue,confidence
+"Y01","열기가 나고 땀이 난다","身体发热、出汗","head_red","上方脸部发红伴热气线","visible"
+"Y02","얼굴이 붉게 상기되고 가슴이 뛴다","脸红、心跳加速","head_pink","第二排粉色面部","visible"
+"Y03","현기를 느끼며 식은 땀을 흘린다","头晕/眩晕与冒冷汗","head_blue","第三排脸部发蓝","partially_legible"
+"Y04","몸과 목소리가 과하게 떨린다","身体或声音发抖","head_purple","第四排张口与颤抖符号","visible"
+"Y05","입이 마르고 몸과 얼굴이 경직된다","口干、脸部/身体僵硬","head_orange","第五排面部僵硬和颤抖牙齿","visible"
