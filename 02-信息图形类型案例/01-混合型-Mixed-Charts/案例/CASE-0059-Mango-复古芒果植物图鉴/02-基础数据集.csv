@@ -1,0 +1,11 @@
+visual_id,position,element,representation,evidence_status,data_limit
+MG59-01,顶部中央,Mango标题,typography,visible_visual,仅可核标题
+MG59-02,中央左,大型红黄芒果与水滴,whole_fruit_illustration,visible_visual,不确定品种
+MG59-03,中央右,大型绿黄芒果与叶片,whole_fruit_illustration,visible_visual,不确定品种
+MG59-04,左上,弧形芒果切瓣,slice_illustration,visible_visual,不推断营养
+MG59-05,右上,带叶芒果整果与切半果,fruit_section_illustration,visible_visual,不确定品种或数据
+MG59-06,左中,带果核长条剖切,seed_section_illustration,visible_visual,非按比例工程图
+MG59-07,中下,带核剖面和细长切片,slice_section_illustration,visible_visual,不推断尺寸
+MG59-08,底部左右,芒果切丁与果皮摆盘,diced_fruit_illustration,visible_visual,切法示例非步骤计时
+MG59-09,左侧顶部,渐变色条和文字列,mini_bar_legend,unreadable_data,未获得可信值轴单位与分母
+MG59-10,中右及下部,色块小表及箭头注释,mini_table_annotations,unreadable_data,数字与文字不宜转录
