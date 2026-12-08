@@ -1,0 +1,6 @@
+layer_order,turkish_label,chinese_label,lower_altitude_km,upper_altitude_km,visual_examples,evidence_status,notes
+1,TROPOSFER,对流层,0,20,"水汽、天气与云、飞机",printed_unverified,"海报标注20km为分界；真实厚度随纬度变化"
+2,STRATOSFER,平流层,20,50,"热气球、臭氧/喷气气流文字",printed_unverified,"图示用气球辅助；气球不代表真实固定飞行高度"
+3,MEZOSFER,中间层,50,85,"燃烧流星",printed_unverified,"高度为本图标签而非权威统一界面"
+4,TERMOSFER,热层,85,690,"极光、航天器照片",printed_unverified,"太阳活动等会影响边界；原图数值并非唯一科学界定"
+5,EKZOSFER,外逸层,690,10000,"卫星、通信描述",printed_unverified,"上端10000km为原图标注，不能当明确物理外界线"
