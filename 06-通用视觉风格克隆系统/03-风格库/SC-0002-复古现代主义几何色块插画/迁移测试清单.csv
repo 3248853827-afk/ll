@@ -1,0 +1,6 @@
+"test_id","theme","category","chat_generated_filename","status","observed_preserved_style","limitations"
+"T01","自然植物","植物有机形态","a_flat_geometric_mid_century_modern_abstract_bot.png","实际生成","朱红、姜黄、深蓝、米白黑；硬边几何拼接、细密印刷颗粒均保持","有较多花叶纹样，但仍可识别；未进行受众辨识实验"
+"T02","静物器具","功能物品静物","a_flat_geometric_still_life_poster_in_retro_modern.png","实际生成","限定色板、几何器具剪影、平面拼贴与中轴/偏轴关系一致","个别器具结构被装饰化，非严格工业产品表达"
+"T03","城市建筑","空间及建筑","a_stylized_geometric_cityscape_poster_in_retro_mod.png","实际生成","几何建筑块、弧形窗洞、限色与哑光颗粒保持","建筑比例和城市空间并非真实测绘或精确结构"
+"T04","人物肖像","人物面部","a_bold_geometric_cubist_style_portrait_illustratio.png","实际生成","面部左右异色分面、硬边色块、限定色板及简化黑线稳定","面部出现抽象化和不对称夸张；不能用于要求保留真实身份的肖像"
+"T05","抽象概念","非具象构成","a_flat_textured_retro_modernist_geometric_abstrac.png","实际生成","抽象圆盘、弧、直角、冷暖色与轻微版画颗粒保留","失去具体叙事对象后较接近纯构成，需在展示设计中另加标题"
